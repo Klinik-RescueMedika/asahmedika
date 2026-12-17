@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src https://script.google.com https://*.googleusercontent.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151F28" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Asah Medika">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Asah Medika</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="shell.css">
+<script src="config.js"></script>
+<script src="shell.js" defer></script>
+</head>
+<body>
+<main class="stage">
+  <h1 class="sr-only">Asah Medika</h1>
+  <iframe id="frame" title="Aplikasi Asah Medika"></iframe>
+</main>
+<section class="gate" id="gate" role="status" aria-live="polite">
+  <div class="card">
+    <h2 id="gateTitle">Memuat aplikasi</h2>
+    <p id="gateText">Mohon tunggu sebentar.</p>
+    <div class="actions" id="gateActions" hidden>
+      <button type="button" class="btn primary" id="retryBtn" hidden>Coba lagi</button>
+      <a class="btn" id="directLink" target="_blank" rel="noopener noreferrer" hidden>Buka langsung</a>
+      <button type="button" class="btn" id="showBtn" hidden>Tampilkan saja</button>
+    </div>
+  </div>
+</section>
+<noscript><p class="noscript">Aplikasi memerlukan JavaScript. Aktifkan JavaScript lalu muat ulang halaman.</p></noscript>
+</body>
+</html>
